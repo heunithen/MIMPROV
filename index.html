@@ -107,11 +107,11 @@
 <section class="section" id="personaje"><div class="kicker">03 · Tu protagonista</div><h2>Arquetipos</h2>
 <p>El Arquetipo describe el tipo general de protagonista que quieres interpretar. No es una profesión ni limita la historia del personaje. Junto con el Concepto, ayuda a definir su identidad y permite determinar si una acción está suficientemente relacionada con él como para gastar monedas de esfuerzo. La relación debe tener sentido en la ficción y se acuerda con el Narrador.</p>
 <div class="grid2">
-<article class="card"><h3>Valiente</h3><p>Se enfrenta a los peligros sin retroceder. Actúa con decisión cuando otros dudan, soporta la presión y está dispuesto a ponerse en riesgo para proteger o defender aquello que considera importante.</p><p><b>Enfoque característico:</b> Tenacidad 1.</p><p><b>Rasgos fijos:</b> Peleador, Superviviente.</p></article>
-<article class="card"><h3>Místico</h3><p>Se interesa por lo oculto, lo inexplicable y las fuerzas que escapan a la comprensión cotidiana. Observa señales, busca significados y conoce prácticas, tradiciones o saberes poco comunes.</p><p><b>Enfoque característico:</b> Disciplina 1.</p><p><b>Rasgos fijos:</b> Observador, Conocedor de…</p></article>
-<article class="card"><h3>Investigador</h3><p>Se dedica a descubrir respuestas mediante el estudio, la observación y el análisis. Reúne información, examina pruebas, reconstruye acontecimientos y conecta indicios para comprender lo ocurrido.</p><p><b>Enfoque característico:</b> Ingenio 1.</p><p><b>Rasgos fijos:</b> Investigador, Conocedor de…</p></article>
-<article class="card"><h3>Atlético</h3><p>Destaca por su preparación física y el dominio de su cuerpo. Confía en su fuerza, coordinación, velocidad y resistencia para superar obstáculos y realizar esfuerzos exigentes.</p><p><b>Enfoque característico:</b> Instinto 1.</p><p><b>Rasgos fijos:</b> Atlético, Superviviente.</p></article>
-<article class="card"><h3>Sociable</h3><p>Se desenvuelve con facilidad entre otras personas. Sabe comunicarse, generar confianza, negociar y reunir voluntades para alcanzar objetivos compartidos.</p><p><b>Enfoque característico:</b> Ingenio 1.</p><p><b>Rasgos fijos:</b> Persuasivo, Liderazgo.</p></article>
+<article class="card"><h3>Valiente</h3><p>Se enfrenta a los peligros sin retroceder. Actúa con decisión cuando otros dudan, soporta la presión y está dispuesto a ponerse en riesgo para proteger o defender aquello que considera importante.</p><p><b>Enfoque característico:</b> Tenacidad 1.</p><p><b>Rasgos fijos:</b> Peleador, Superviviente.</p><p><b>Capacidad — Inspirar:</b> Una vez por sesión, puedes inspirar a alguien con tus palabras o acciones y eliminar un Estado tuyo o de un compañero.</p></article>
+<article class="card"><h3>Místico</h3><p>Se interesa por lo oculto, lo inexplicable y las fuerzas que escapan a la comprensión cotidiana. Observa señales, busca significados y conoce prácticas, tradiciones o saberes poco comunes.</p><p><b>Enfoque característico:</b> Disciplina 1.</p><p><b>Rasgos fijos:</b> Observador, Conocedor de…</p><p><b>Capacidad — Sexto sentido:</b> Una vez por sesión, lanza 1d6 para percibir lo sobrenatural que te rodea. Con 1–3 no percibes nada. Con 4–5 percibes lo sobrenatural, pero este también te percibe. Con 6 lo percibes sin que advierta tu presencia.</p></article>
+<article class="card"><h3>Investigador</h3><p>Se dedica a descubrir respuestas mediante el estudio, la observación y el análisis. Reúne información, examina pruebas, reconstruye acontecimientos y conecta indicios para comprender lo ocurrido.</p><p><b>Enfoque característico:</b> Ingenio 1.</p><p><b>Rasgos fijos:</b> Investigador, Conocedor de…</p><p><b>Capacidad — Una pista:</b> Una vez por sesión, puedes encontrar una pista sin necesidad de investigar. El Narrador te revela una pista relevante que tu personaje habría podido descubrir.</p></article>
+<article class="card"><h3>Atlético</h3><p>Destaca por su preparación física y el dominio de su cuerpo. Confía en su fuerza, coordinación, velocidad y resistencia para superar obstáculos y realizar esfuerzos exigentes.</p><p><b>Enfoque característico:</b> Instinto 1.</p><p><b>Rasgos fijos:</b> Atlético, Superviviente.</p><p><b>Capacidad — Superación física:</b> Una vez por sesión, cuando una acción física importante tenga un fracaso o un éxito con consecuencia, puedes convertir el resultado en un éxito limpio.</p></article>
+<article class="card"><h3>Sociable</h3><p>Se desenvuelve con facilidad entre otras personas. Sabe comunicarse, generar confianza, negociar y reunir voluntades para alcanzar objetivos compartidos.</p><p><b>Enfoque característico:</b> Ingenio 1.</p><p><b>Rasgos fijos:</b> Persuasivo, Liderazgo.</p><p><b>Capacidad — Contacto:</b> Una vez por sesión, puedes recurrir a un contacto que podría ayudarte y que tiene relación con la trama. No está obligado a ayudarte; el Narrador determina quién es y cuál es su relación contigo.</p></article>
 </div></section>
 
 <section class="section" id="enfoques"><div class="kicker">04 · Cómo afrontas los desafíos</div><h2>Enfoques</h2>
@@ -242,6 +242,7 @@
     <div class="sheet-field"><label for="charArchetype">Arquetipo</label><select id="charArchetype" data-save><option value="">— Elige un Arquetipo —</option><option value="Valiente">Valiente</option><option value="Místico">Místico</option><option value="Investigador">Investigador</option><option value="Atlético">Atlético</option><option value="Sociable">Sociable</option></select></div>
     <div class="sheet-field"><label for="charAge">Edad</label><input id="charAge" data-save placeholder="Edad"></div>
     <div class="sheet-field sheet-wide"><label for="charConcept">Concepto</label><textarea id="charConcept" data-save placeholder="¿Quién es y qué lo caracteriza?"></textarea></div>
+    <div class="sheet-field sheet-wide"><label>Capacidad del arquetipo</label><textarea id="charAbility" readonly rows="3" placeholder="Selecciona un Arquetipo para ver su capacidad."></textarea></div>
     <div class="sheet-field sheet-wide"><label for="charAppearance">Apariencia</label><textarea id="charAppearance" data-save placeholder="Descripción física, vestimenta y detalles distintivos."></textarea></div>
    </div>
   </section>
@@ -358,11 +359,11 @@ const b=document.getElementById('menuBtn'),n=document.getElementById('navlinks')
  document.querySelectorAll('#ficha-personaje input[type="checkbox"][id^="state"]').forEach(el=>el.addEventListener('change',persist));
  const approaches=[...document.querySelectorAll('[data-approach]')];
  const archetypeData={
-  "Valiente":{approaches:{approachTenacidad:1},traits:["Peleador","Superviviente"]},
-  "Místico":{approaches:{approachDisciplina:1},traits:["Observador","Conocedor de…"]},
-  "Investigador":{approaches:{approachIngenio:1},traits:["Investigador","Conocedor de…"]},
-  "Atlético":{approaches:{approachInstinto:1},traits:["Atlético","Superviviente"]},
-  "Sociable":{approaches:{approachIngenio:1},traits:["Persuasivo","Liderazgo"]}
+  "Valiente":{approaches:{approachTenacidad:1},traits:["Peleador","Superviviente"],ability:"Una vez por sesión, puedes inspirar a alguien con tus palabras o acciones y eliminar un Estado tuyo o de un compañero."},
+  "Místico":{approaches:{approachDisciplina:1},traits:["Observador","Conocedor de…"],ability:"Una vez por sesión, lanza 1d6 para percibir lo sobrenatural que te rodea. Con 1–3 no percibes nada. Con 4–5 percibes lo sobrenatural, pero este también te percibe. Con 6 lo percibes sin que advierta tu presencia."},
+  "Investigador":{approaches:{approachIngenio:1},traits:["Investigador","Conocedor de…"],ability:"Una vez por sesión, puedes encontrar una pista sin necesidad de investigar. El Narrador te revela una pista relevante que tu personaje habría podido descubrir."},
+  "Atlético":{approaches:{approachInstinto:1},traits:["Atlético","Superviviente"],ability:"Una vez por sesión, cuando una acción física importante tenga un fracaso o un éxito con consecuencia, puedes convertir el resultado en un éxito limpio."},
+  "Sociable":{approaches:{approachIngenio:1},traits:["Persuasivo","Liderazgo"],ability:"Una vez por sesión, puedes recurrir a un contacto que podría ayudarte y que tiene relación con la trama. No está obligado a ayudarte; el Narrador determina quién es y cuál es su relación contigo."}
  };
  let approachBase={};
  if(saved.approaches)approaches.forEach(el=>{if(saved.approaches[el.id]!==undefined)el.value=saved.approaches[el.id]});
@@ -383,6 +384,7 @@ const b=document.getElementById('menuBtn'),n=document.getElementById('navlinks')
  }
  function applyArchetype(reset){
   const data=archetypeData[document.getElementById('charArchetype').value];
+  const abilityField=document.getElementById('charAbility');if(abilityField)abilityField.value=data?.ability||'';
   approachBase=data?data.approaches:{};
   if(data){
    if(reset){

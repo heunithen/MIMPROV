@@ -97,7 +97,7 @@
 <ol class="steps">
 <li><div><b>Elige un Arquetipo.</b><br>El Arquetipo aporta 1 punto en su Enfoque más característico y 2 Rasgos fijos.</div></li>
 <li><div><b>Define el Concepto.</b><br>Escribe una frase que explique quién es tu personaje, qué lo caracteriza y qué guía sus acciones. El Arquetipo y el Concepto forman juntos su identidad y determinan cuándo puede gastar monedas de esfuerzo.</div></li>
-<li><div><b>Completa tus Enfoques.</b><br>Distribuye 1 punto adicional libremente entre los cuatro Enfoques. Puedes colocarlo en el Enfoque característico del Arquetipo o en otro. Ningún Enfoque puede superar 2 y comienzas con 2 puntos en total.</div></li>
+<li><div><b>Completa tus Enfoques.</b><br>Distribuye 2 puntos adicionales entre los cuatro Enfoques. Puedes asignar 1 de ellos al Enfoque característico del Arquetipo para elevarlo a 2; el otro punto debe ir a un Enfoque distinto. Los demás Enfoques no pueden superar 1. Comienzas con 3 puntos en total.</div></li>
 <li><div><b>Completa tus Rasgos.</b><br>Conserva los 2 Rasgos fijos del Arquetipo y elige 1 Rasgo adicional de la lista disponible. «Iniciado en lo arcano» es una opción adicional, no un Rasgo fijo de ningún Arquetipo.</div></li>
 <li><div><b>Recibe tu equipo.</b><br>Obtienes los tres objetos asociados a cada uno de tus tres Rasgos elegidos.</div></li>
 <li><div><b>Anota tus recursos.</b><br>Comienzas con 6 puntos de Voluntad y recibes 6 monedas de esfuerzo al inicio de cada sesión.</div></li>
@@ -258,7 +258,7 @@
     <div class="approach"><label for="approachInstinto">Instinto</label><input id="approachInstinto" data-approach type="number" min="0" max="2" value="0"></div>
     <div class="approach"><label for="approachIngenio">Ingenio</label><input id="approachIngenio" data-approach type="number" min="0" max="2" value="0"></div>
    </div>
-   <div class="point-total" id="approachTotal" aria-live="polite">Puntos asignados: 0 / 2</div><p class="sheet-hint">El Arquetipo aporta 1 punto en su Enfoque más característico. Distribuye 1 punto adicional libremente entre cualquiera de los cuatro Enfoques, incluso en el mismo. Ningún Enfoque puede superar 2. Cada punto aporta 1d6.</p>
+   <div class="point-total" id="approachTotal" aria-live="polite">Puntos asignados: 0 / 3</div><p class="sheet-hint">El Arquetipo aporta 1 punto en su Enfoque característico. Distribuye 2 puntos adicionales: puedes asignar uno al Enfoque característico para elevarlo a 2 y el otro a un Enfoque distinto. Los demás Enfoques pueden tener como máximo 1 punto. Cada punto aporta 1d6.</p>
   </section>
   <section class="sheet-panel full">
    <h3><svg class="sheet-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m5 12 4 4L19 6"/><path d="M4 3h16v18H4z"/></svg>Rasgos</h3>
@@ -369,12 +369,12 @@ const b=document.getElementById('menuBtn'),n=document.getElementById('navlinks')
  if(saved.approaches)approaches.forEach(el=>{if(saved.approaches[el.id]!==undefined)el.value=saved.approaches[el.id]});
  let lastApproachValues=approaches.map(e=>Number(e.value)||0);
  function updateApproaches(changed){
-  approaches.forEach(el=>{const min=approachBase[el.id]||0;el.min=String(min);el.max='2';el.disabled=false;el.value=Math.max(min,Math.min(2,Number(el.value)||0))});
+  approaches.forEach(el=>{const min=approachBase[el.id]||0;const max=min?2:1;el.min=String(min);el.max=String(max);el.disabled=false;el.value=Math.max(min,Math.min(max,Number(el.value)||0))});
   let total=approaches.reduce((s,e)=>s+(Number(e.value)||0),0);
-  if(total>2&&changed){changed.value=String(lastApproachValues[approaches.indexOf(changed)]);total=approaches.reduce((s,e)=>s+(Number(e.value)||0),0)}else if(total>2){let extras=approaches.filter(el=>(Number(el.value)||0)>(approachBase[el.id]||0)).sort((a,b)=>((Number(b.value)||0)-(approachBase[b.id]||0))-((Number(a.value)||0)-(approachBase[a.id]||0)));approaches.forEach(el=>el.value=String(approachBase[el.id]||0));if(extras.length)extras[0].value=String((approachBase[extras[0].id]||0)+1);total=approaches.reduce((s,e)=>s+(Number(e.value)||0),0)}
+  if(total>3&&changed){changed.value=String(lastApproachValues[approaches.indexOf(changed)]);total=approaches.reduce((s,e)=>s+(Number(e.value)||0),0)}else if(total>3){let extras=approaches.filter(el=>(Number(el.value)||0)>(approachBase[el.id]||0)).sort((a,b)=>((Number(b.value)||0)-(approachBase[b.id]||0))-((Number(a.value)||0)-(approachBase[a.id]||0)));approaches.forEach(el=>el.value=String(approachBase[el.id]||0));if(extras.length)extras[0].value=String((approachBase[extras[0].id]||0)+1);total=approaches.reduce((s,e)=>s+(Number(e.value)||0),0)}
   lastApproachValues=approaches.map(e=>Number(e.value)||0);
   const fixed=Object.values(approachBase).reduce((s,v)=>s+v,0);
-  document.getElementById('approachTotal').textContent='Puntos asignados: '+total+' / 2 · '+fixed+' fijo'+(fixed===1?'':'s')+(total===2?' · Completo':'');
+  document.getElementById('approachTotal').textContent='Puntos asignados: '+total+' / 3 · '+fixed+' fijo'+(fixed===1?'':'s')+(total===2?' · Completo':'');
   document.getElementById('approachTotal').style.color=total===2?'var(--accent)':'var(--accent2)';
   persist()
  }
@@ -446,7 +446,7 @@ const b=document.getElementById('menuBtn'),n=document.getElementById('navlinks')
   function exportCharacterJSON(){
    const traits=traitSelects.map(select=>select.value).filter(Boolean).map(trait=>trait==='Conocedor de…'?'Conocedor de...':trait);
    const approachTotal=approaches.reduce((sum,input)=>sum+(Number(input.value)||0),0);
-   if(!document.getElementById('charName').value.trim()||!document.getElementById('charArchetype').value||!document.getElementById('charConcept').value.trim()||traits.length!==3||approachTotal!==2){alert('Completa nombre, arquetipo, concepto, tres Rasgos y los dos puntos de Enfoque antes de exportar.');return;}
+   if(!document.getElementById('charName').value.trim()||!document.getElementById('charArchetype').value||!document.getElementById('charConcept').value.trim()||traits.length!==3||approachTotal!==3){alert('Completa nombre, arquetipo, concepto, tres Rasgos y los tres puntos de Enfoque antes de exportar.');return;}
    const inventory=[];
    let itemId=1;
    const equipmentLines=equipmentField.value.split('\n').map(line=>line.trim()).filter(Boolean);

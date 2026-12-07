@@ -305,7 +305,7 @@ const b=document.getElementById('menuBtn'),n=document.getElementById('navlinks')
  let saved={};
  try{saved=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){saved={}}
  let avatarData=saved.avatarData||'';
- let will=Number.isFinite(saved.will)?Math.max(0,Math.min(6,((Number(saved.maxWill)||4)<=4&&saved.will>=4)?6:saved.will)):6;
+ let will=Number.isFinite(saved.will)?Math.max(0,Math.min(4,saved.will)):4;
  let effort=Number.isFinite(saved.effort)?Math.max(0,Math.min(4,saved.effort)):4;
  let selectedSpells=[];
  const fields=[...document.querySelectorAll('#ficha-personaje [data-save]')];

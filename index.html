@@ -67,6 +67,63 @@
  .sheet-head{border-color:#aaa!important}
  .sheet-field input::placeholder,.sheet-field textarea::placeholder{color:#777!important}
 }
+
+/* Estética de manual clásico */
+:root{--bg:#e9dfc8;--panel:#f4ecd9;--panel2:#e5d7ba;--line:#c4b18e;--text:#38291d;--muted:#78654f;--accent:#79502f;--accent2:#a47743;--red:#9b5142;--blue:#54727a;--max:1320px}
+body{background:#d8c8a8;color:var(--text);font-family:Georgia,'Times New Roman',serif}
+.topbar{background:#e9dfc8ed;border-color:var(--line)}
+.brand{color:#684329}.brand small{color:#806c53}
+.navlinks a{color:#705b44}.navlinks a:hover{color:#432d1b}
+.menu{border-color:var(--line);color:var(--text)}
+.hero{padding-top:76px;padding-bottom:65px}
+.eyebrow,.kicker{color:#986b3c}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif}
+h1 span{color:#79502f}
+.lead{color:#65513b}
+.primary{background:#79502f;color:#fff8e9}
+.secondary{border-color:#bda987;color:#5a402a}
+.hero-card{background:linear-gradient(145deg,#f5ecd9,#e4d4b5);border-color:#bda987;box-shadow:0 12px 35px #5d432322}
+.hero-card .dice{color:#956a37}.big-die{color:#79502f}.hero-card p{color:#78654f}
+.stat{background:#e8dcc3}.stat b{color:#79502f}.stat span{color:#78654f}
+.layout{grid-template-columns:205px minmax(0,1fr);gap:38px}
+.sidebar{border-color:var(--line)}
+.sidebar strong{color:#986b3c}.sidebar a{color:#78654f}
+.sidebar a:before{color:#986b3c}.sidebar a:hover{color:#38291d;border-color:#79502f;background:#79502f0d}
+.intro{border-color:var(--line)}.intro p{color:#705b44}
+.layout>main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:25px;align-content:start}
+.layout>main>.intro,.layout>main>.sheet-section{grid-column:1/-1}
+.section{padding:20px 22px 25px;margin:0 0 22px;background:#f2e9d6;border:1px solid #c9b895;border-radius:3px;box-shadow:0 3px 10px #654b2a12;break-inside:avoid}
+.section h2{color:#573a25;border-bottom:1px solid #d1c0a0;padding-bottom:10px}
+.section h3{color:#76502f}
+.section p,.section ul,.section ol{color:#594733}
+.callout{background:#e8dcc3;color:#513b28;border-color:#79502f}
+.callout.gold{border-color:#a47743}.callout.red{border-color:#9b5142}
+.card,.trait{background:#eee3cd;border-color:#c9b895}
+.card h3,.trait h3{color:#79502f}.card p{color:#705b44}
+.tag,.equipment{color:#946b3b!important}
+th{color:#8a6035}th,td{border-color:#d2c2a5}td{color:#594733}
+.formula{background:#e3d5b9;border-color:#c4b18e;color:#69472b}
+.steps li:before{background:#79502f;color:#fff4df}
+.footer{border-color:var(--line);color:#78654f}.footer b{color:#79502f}
+.sheet-section{background:linear-gradient(145deg,#f4ecd9,#e5d7ba);border-color:#bda987;box-shadow:0 12px 35px #5d432322}
+.sheet-head{border-color:var(--line)}.sheet-title p{color:#78654f}
+.sheet-panel{background:#f8f1e3;border-color:#c9b895}
+.sheet-panel h3{color:#79502f}.sheet-icon,.sheet-emblem{color:#986b3c}
+.sheet-field label,.sheet-label{color:#78654f}
+.sheet-field input,.sheet-field textarea,.sheet-field select{background:#fffaf0;color:#38291d;border-color:#c4b18e}
+.sheet-field input:focus,.sheet-field textarea:focus{border-color:#79502f}
+.sheet-btn{background:#e8dcc3;color:#513b28;border-color:#c4b18e}
+.sheet-btn.primary{background:#79502f;color:#fff8e9;border-color:#79502f}
+.approach,.trait-slot,.state-check{background:#eee3cd;border-color:#c9b895;color:#594733}
+.approach label,.sheet-hint,.state-check small{color:#78654f}
+.approach input{background:#fffaf0;border-color:#c4b18e;color:#79502f}
+.resource-dot{background:#eee3cd;border-color:#a99675;color:#806c53}
+.resource-dot.active{background:#79502f;border-color:#79502f;color:#fff8e9}
+.resource-number{color:#79502f}.state-check input{accent-color:#79502f}
+.avatar-frame{background:#eee3cd;border-color:#a99675;color:#986b3c}
+.sheet-footnote{color:#78654f}
+@media(max-width:850px){.layout{grid-template-columns:1fr;gap:25px}.layout>main{grid-template-columns:1fr}.layout>main>.intro,.layout>main>.sheet-section{grid-column:auto}.section{padding:18px}}
+@media(max-width:560px){.hero{padding-top:52px}.section{padding:16px}}
 </style>
 </head>
 <body>

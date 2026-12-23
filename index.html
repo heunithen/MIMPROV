@@ -292,6 +292,19 @@ th{color:#8a6035}th,td{border-color:#d2c2a5}td{color:#594733}
  .book-index[hidden],.book-page[hidden]{display:block!important}
 }
 
+
+/* Corrección de legibilidad y estructura del contenido paginado */
+.book-page-content{display:block!important;color:#594733!important}
+.book-page-content .section{display:block!important;min-width:0!important;padding:0!important;margin:0!important;border:0!important;background:transparent!important;box-shadow:none!important;min-height:0!important;column-count:initial!important}
+.book-page-content .section p,.book-page-content p,.book-page-content li,.book-page-content td{color:#594733!important}
+.book-page-content .section h2,.book-page-content h2,.book-page-content h3,.book-page-content b,.book-page-content strong{color:#573a25!important}
+.book-page-content th{color:#805b35!important}
+.book-page-content table{width:100%;border-collapse:collapse}
+.book-page-content .card,.book-page-content .trait{color:#594733!important}
+.book-page-content .card p,.book-page-content .trait p{color:#594733!important}
+.book-page-content .equipment{color:#805b35!important}
+.book-page-content .tag{color:#805b35!important}
+
 </style>
 </head>
 <body>
@@ -549,69 +562,70 @@ function exportCharacterJSON(){
 (function(){
  function buildBook(){
   const main=document.querySelector('.layout>main');
-  if(!main || main.dataset.bookBuilt) return;
+  if(!main||main.dataset.bookBuilt)return;
   main.dataset.bookBuilt='1';
   const source=[...main.querySelectorAll(':scope > .section:not(#ficha-personaje)')];
-  const intro=main.querySelector(':scope > .intro');
   const book=document.createElement('div');book.id='digitalBook';
   const index=document.createElement('section');index.className='book-index';
   index.innerHTML='<div class="kicker">MIMPROV · MANUAL</div><h2>Contenido</h2><div class="index-list"></div>';
   book.appendChild(index);
   const pages=[];
-  let page=null,content=null,used=0;
-  const LIMIT=2450;
+  let page,content,used=0;
+  const LIMIT=1850;
+  const size=node=>(node.textContent||'').replace(/\s+/g,' ').trim().length;
   function newPage(){
    page=document.createElement('section');page.className='book-page';page.hidden=true;
    content=document.createElement('div');content.className='book-page-content';
    page.appendChild(content);
-   const foot=document.createElement('div');foot.className='book-page-footer';
-   foot.innerHTML='<span>MIMPROV · MANUAL</span><span class="page-number"></span>';
-   page.appendChild(foot);book.appendChild(page);pages.push(page);used=0;
+   const footer=document.createElement('div');footer.className='book-page-footer';
+   footer.innerHTML='<span>MIMPROV · MANUAL</span><span class="page-number"></span>';
+   page.appendChild(footer);book.appendChild(page);pages.push(page);used=0;
   }
-  function textSize(node){return (node.textContent||'').replace(/\\s+/g,' ').trim().length;}
-  function appendBlock(node){content.appendChild(node);used+=textSize(node);}
+  function append(node){content.appendChild(node);used+=size(node);}
   newPage();
   source.forEach(section=>{
-   const nodes=[...section.children];
-   let title=nodes.filter(n=>n.classList.contains('kicker')||n.tagName==='H2');
-   let rest=nodes.filter(n=>!title.includes(n));
-   let group=[...title];
-   if(used>0 && used>LIMIT*.72) newPage();
-   group.forEach(appendBlock);
-   rest.forEach(node=>{
-    const size=textSize(node);
-    if(used>0 && used+size>LIMIT){newPage();title.forEach(n=>appendBlock(n.cloneNode(true)));}
-    appendBlock(node);
+   const heading=[...section.children].filter(n=>n.classList.contains('kicker')||n.tagName==='H2');
+   const body=[...section.children].filter(n=>!heading.includes(n));
+   if(used>0&&used>LIMIT*.68)newPage();
+   heading.forEach(n=>append(n.cloneNode(true)));
+   body.forEach(node=>{
+    const amount=size(node);
+    if(used>0&&used+amount>LIMIT){
+     newPage();
+     heading.forEach(n=>append(n.cloneNode(true)));
+    }
+    append(node.cloneNode(true));
    });
   });
-  pages.forEach((p,i)=>p.querySelector('.page-number').textContent=String(i+2).padStart(2,'0'));
+  pages.forEach((p,i)=>{p.id='book-page-'+(i+2);p.querySelector('.page-number').textContent=String(i+2).padStart(2,'0')});
   const list=index.querySelector('.index-list');
   source.forEach(section=>{
    const heading=section.querySelector('h2');if(!heading)return;
    const title=heading.textContent.trim();
-   const firstNode=section.querySelector('.kicker');
-   let targetPage=pages.findIndex(p=>[...p.querySelectorAll('h2')].some(h=>h.textContent.trim()===title));
-   const a=document.createElement('a');a.className='index-entry';a.href='#book-page-'+(targetPage+2);
-   a.innerHTML='<span>'+title+'</span><span class="dots"></span><span class="page-no">'+(targetPage+2)+'</span>';
+   const target=pages.findIndex(p=>[...p.querySelectorAll('h2')].some(h=>h.textContent.trim()===title));
+   const a=document.createElement('a');a.className='index-entry';a.href='#book-page-'+(target+2);
+   a.innerHTML='<span></span><span class="dots"></span><span class="page-no"></span>';
+   a.children[0].textContent=title;a.children[2].textContent=String(target+2);
    list.appendChild(a);
   });
-  pages.forEach((p,i)=>p.id='book-page-'+(i+2));
   const controls=document.createElement('div');controls.className='book-controls';
   controls.innerHTML='<button type="button" id="bookPrev">← Anterior</button><span id="bookPosition"></span><button type="button" id="bookNext">Siguiente →</button>';
-  main.innerHTML='';main.appendChild(book);main.appendChild(controls);
+  main.replaceChildren(book,controls);
   let current=-1;
   function show(n){
    current=Math.max(-1,Math.min(pages.length-1,n));
    index.hidden=current!==-1;
    pages.forEach((p,i)=>p.hidden=i!==current);
-   document.getElementById('bookPosition').textContent=current===-1?'ÍNDICE':('PÁGINA '+(current+2)+' / '+(pages.length+1));
+   document.getElementById('bookPosition').textContent=current===-1?'ÍNDICE':'PÁGINA '+(current+2)+' / '+(pages.length+1);
    document.getElementById('bookPrev').disabled=current===-1;
    document.getElementById('bookNext').textContent=current===pages.length-1?'Volver al índice':'Siguiente →';
-   window.scrollTo({top:0,behavior:'instant'});
+   window.scrollTo(0,0);
   }
   document.getElementById('bookPrev').addEventListener('click',()=>show(current-1));
   document.getElementById('bookNext').addEventListener('click',()=>show(current===pages.length-1?-1:current+1));
-  list.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show(Number(a.getAttribute('href').split('-').pop())-2)}));
+  list.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{
+   e.preventDefault();show(Number(a.getAttribute('href').split('-').pop())-2);
+  }));
   show(-1);
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',buildBook);else buildBook();

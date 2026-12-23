@@ -184,6 +184,60 @@ th{color:#8a6035}th,td{border-color:#d2c2a5}td{color:#594733}
  .stat b{font-size:18px}.stat span{font-size:8px}
  .sheet-actions{width:100%}.sheet-btn{flex:1;padding:9px 7px}
 }
+
+/* Manual paginado: páginas completas, sin mosaico de tarjetas */
+@media screen {
+  .layout {display:block;max-width:100%;padding:0 22px 70px}
+  .layout>main {display:block;max-width:900px;margin:0 auto}
+  .layout>main>.intro,
+  .layout>main>.section {
+    width:100%;max-width:900px;margin:0 auto 34px;
+    background:#f4ecd9;border:1px solid #c9b895;border-radius:0;
+    box-shadow:0 7px 24px #654b2a18;
+  }
+  .layout>main>.intro {padding:42px 54px;margin-bottom:34px}
+  .layout>main>.section {
+    min-height:1120px;padding:42px 54px 54px;
+    display:flow-root;
+    column-count:2;column-gap:34px;column-rule:1px solid #ddcfb4;
+  }
+  .layout>main>.section>.kicker,
+  .layout>main>.section>h2 {column-span:all}
+  .layout>main>.section>.kicker {margin-bottom:8px}
+  .layout>main>.section>h2 {margin-bottom:24px;padding-bottom:14px}
+  .section h3,.section p,.section li,.callout,.formula,.tablewrap,.trait,.card {
+    break-inside:avoid;page-break-inside:avoid
+  }
+  .grid2,.grid3 {display:block;margin:14px 0}
+  .card,.trait {
+    background:transparent;border:0;border-bottom:1px solid #d8c7a8;
+    border-radius:0;box-shadow:none;padding:10px 0;margin:8px 0;
+  }
+  .card h3,.trait h3 {margin:0 0 5px}
+  .callout {background:#eadfc9;border-radius:0;padding:12px 15px}
+  .layout>.sidebar {max-width:900px;margin:0 auto 24px;position:static;
+    border:0;border-bottom:1px solid var(--line);padding:8px 0 15px}
+}
+@media screen and (max-width:850px) {
+  .layout {padding:0 14px 40px}
+  .layout>main>.intro {padding:26px 24px}
+  .layout>main>.section {
+    min-height:0;padding:28px 24px 34px;
+    column-count:1;column-rule:0;margin-bottom:20px
+  }
+}
+@media print {
+  .layout>main {display:block!important}
+  .layout>main>.section {
+    min-height:0!important;break-after:page;page-break-after:always;
+    column-count:2!important;column-gap:8mm!important;
+    background:#fff!important;border:0!important;box-shadow:none!important;
+    padding:8mm!important;margin:0!important
+  }
+  .layout>main>.section:last-of-type {break-after:auto;page-break-after:auto}
+  .layout>main>.intro {break-after:page;page-break-after:always}
+}
+
 </style>
 </head>
 <body>

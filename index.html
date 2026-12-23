@@ -238,6 +238,60 @@ th{color:#8a6035}th,td{border-color:#d2c2a5}td{color:#594733}
   .layout>main>.intro {break-after:page;page-break-after:always}
 }
 
+
+/* Libro digital: paginación editorial */
+.layout{display:block!important;max-width:none!important;padding:0 20px 70px!important}
+.layout>.sidebar{display:none!important}
+.layout>main{display:block!important;max-width:980px;margin:0 auto!important}
+.layout>main>.intro,.layout>main>.section:not(#ficha-personaje){display:none}
+.book-index,.book-page{width:min(100%,920px);margin:28px auto;background:#f5eedf;border:1px solid #c8b895;box-shadow:0 8px 28px #49351c18;color:#38291d}
+.book-index{min-height:720px;padding:58px 68px}
+.book-index h2{font-size:38px;margin:0 0 30px;color:#573a25;border-bottom:1px solid #c9b895;padding-bottom:18px}
+.book-index .index-entry{display:grid;grid-template-columns:auto 1fr 32px;gap:10px;align-items:baseline;padding:9px 0;border-bottom:1px dotted #b9a582;color:#594733;text-decoration:none;font-size:17px}
+.index-entry .dots{border-bottom:1px dotted #aa9673;transform:translateY(-4px)}
+.index-entry .page-no{text-align:right;font:14px 'DM Mono',monospace;color:#8a6035}
+.book-page{min-height:720px;padding:48px 58px 42px;position:relative;display:flex;flex-direction:column}
+.book-page-content{column-count:2;column-gap:34px;column-rule:1px solid #dfd2b9;flex:1}
+.book-page-content .section{display:contents}
+.book-page-content h2{font-size:27px;color:#573a25;border-bottom:1px solid #d1c0a0;padding:0 0 8px;margin:0 0 13px;break-after:avoid}
+.book-page-content .kicker{font:11px 'DM Mono',monospace;color:#986b3c;letter-spacing:.12em;margin:0 0 6px;break-after:avoid}
+.book-page-content h3{font-size:17px;color:#76502f;margin:17px 0 6px;break-after:avoid}
+.book-page-content p,.book-page-content ul,.book-page-content ol,.book-page-content table,.book-page-content .callout,.book-page-content .card,.book-page-content .trait,.book-page-content .formula{break-inside:avoid;page-break-inside:avoid}
+.book-page-content p{font-size:14px;line-height:1.55;color:#594733;margin:7px 0}
+.book-page-content ul,.book-page-content ol{font-size:14px;line-height:1.5;color:#594733}
+.book-page-content table{font-size:12px;margin:12px 0}
+.book-page-content th,.book-page-content td{padding:7px 9px}
+.book-page-content .grid2,.book-page-content .grid3{display:block;margin:10px 0}
+.book-page-content .card,.book-page-content .trait{background:transparent;border:0;border-bottom:1px solid #d9c9aa;border-radius:0;box-shadow:none;padding:9px 0;margin:0 0 9px}
+.book-page-content .card h3,.book-page-content .trait h3{margin:0 0 4px;font-size:16px}
+.book-page-content .card p,.book-page-content .trait p{font-size:13px}
+.book-page-content .tag{font-size:9px}
+.book-page-content .equipment{font-size:11px!important}
+.book-page-footer{display:flex;justify-content:space-between;border-top:1px solid #c9b895;padding-top:10px;margin-top:22px;color:#8a7658;font:11px 'DM Mono',monospace}
+.book-controls{width:min(100%,920px);margin:0 auto 32px;display:flex;align-items:center;justify-content:center;gap:18px;color:#705b44;font:13px 'DM Mono',monospace}
+.book-controls button{border:1px solid #bda987;background:#f5eedf;color:#573a25;padding:9px 15px;cursor:pointer}
+.book-controls button:disabled{opacity:.35;cursor:default}
+.book-page[hidden]{display:none}
+.book-index[hidden]{display:none}
+@media(max-width:700px){
+ .layout{padding:0 10px 35px!important}
+ .book-index,.book-page{margin:12px auto;min-height:0;padding:28px 23px 24px;box-shadow:0 3px 12px #49351c12}
+ .book-index h2{font-size:29px}
+ .book-index .index-entry{font-size:14px;grid-template-columns:auto 1fr 25px}
+ .book-page-content{column-count:1;column-rule:0}
+ .book-page-content h2{font-size:25px}
+ .book-page-content p,.book-page-content ul,.book-page-content ol{font-size:14px}
+ .book-controls{gap:10px;margin:0 auto 24px}
+ .book-controls button{padding:8px 11px}
+}
+@media print{
+ .topbar,.hero,.footer,.book-controls{display:none!important}
+ .layout{padding:0!important}
+ .book-index,.book-page{display:block!important;width:100%;min-height:0;margin:0;padding:14mm 15mm 12mm;border:0;box-shadow:none;break-after:page;page-break-after:always}
+ .book-page-content{column-count:2}
+ .book-index[hidden],.book-page[hidden]{display:block!important}
+}
+
 </style>
 </head>
 <body>
@@ -488,6 +542,79 @@ function exportCharacterJSON(){
   document.getElementById('sheetExport').addEventListener('click',exportCharacterJSON);
   document.getElementById('sheetPrint').addEventListener('click',()=>window.print());
  document.getElementById('sheetReset').addEventListener('click',()=>{if(!confirm('¿Limpiar todos los datos de esta ficha?'))return;localStorage.removeItem(key);fields.forEach(el=>{if(el.type==='checkbox')el.checked=false;else el.value=el.id.startsWith('state')?'0':''});document.getElementById("charInspiration").checked=true;avatarData='';avatar.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="3.5"/><path d="M4 21c.5-4.5 3-7 8-7s7.5 2.5 8 7"/></svg>';applyArchetype();setWill(6);updateStateTotal();persist()});
+})();
+</script>
+
+<script>
+(function(){
+ function buildBook(){
+  const main=document.querySelector('.layout>main');
+  if(!main || main.dataset.bookBuilt) return;
+  main.dataset.bookBuilt='1';
+  const source=[...main.querySelectorAll(':scope > .section:not(#ficha-personaje)')];
+  const intro=main.querySelector(':scope > .intro');
+  const book=document.createElement('div');book.id='digitalBook';
+  const index=document.createElement('section');index.className='book-index';
+  index.innerHTML='<div class="kicker">MIMPROV · MANUAL</div><h2>Contenido</h2><div class="index-list"></div>';
+  book.appendChild(index);
+  const pages=[];
+  let page=null,content=null,used=0;
+  const LIMIT=2450;
+  function newPage(){
+   page=document.createElement('section');page.className='book-page';page.hidden=true;
+   content=document.createElement('div');content.className='book-page-content';
+   page.appendChild(content);
+   const foot=document.createElement('div');foot.className='book-page-footer';
+   foot.innerHTML='<span>MIMPROV · MANUAL</span><span class="page-number"></span>';
+   page.appendChild(foot);book.appendChild(page);pages.push(page);used=0;
+  }
+  function textSize(node){return (node.textContent||'').replace(/\\s+/g,' ').trim().length;}
+  function appendBlock(node){content.appendChild(node);used+=textSize(node);}
+  newPage();
+  source.forEach(section=>{
+   const nodes=[...section.children];
+   let title=nodes.filter(n=>n.classList.contains('kicker')||n.tagName==='H2');
+   let rest=nodes.filter(n=>!title.includes(n));
+   let group=[...title];
+   if(used>0 && used>LIMIT*.72) newPage();
+   group.forEach(appendBlock);
+   rest.forEach(node=>{
+    const size=textSize(node);
+    if(used>0 && used+size>LIMIT){newPage();title.forEach(n=>appendBlock(n.cloneNode(true)));}
+    appendBlock(node);
+   });
+  });
+  pages.forEach((p,i)=>p.querySelector('.page-number').textContent=String(i+2).padStart(2,'0'));
+  const list=index.querySelector('.index-list');
+  source.forEach(section=>{
+   const heading=section.querySelector('h2');if(!heading)return;
+   const title=heading.textContent.trim();
+   const firstNode=section.querySelector('.kicker');
+   let targetPage=pages.findIndex(p=>[...p.querySelectorAll('h2')].some(h=>h.textContent.trim()===title));
+   const a=document.createElement('a');a.className='index-entry';a.href='#book-page-'+(targetPage+2);
+   a.innerHTML='<span>'+title+'</span><span class="dots"></span><span class="page-no">'+(targetPage+2)+'</span>';
+   list.appendChild(a);
+  });
+  pages.forEach((p,i)=>p.id='book-page-'+(i+2));
+  const controls=document.createElement('div');controls.className='book-controls';
+  controls.innerHTML='<button type="button" id="bookPrev">← Anterior</button><span id="bookPosition"></span><button type="button" id="bookNext">Siguiente →</button>';
+  main.innerHTML='';main.appendChild(book);main.appendChild(controls);
+  let current=-1;
+  function show(n){
+   current=Math.max(-1,Math.min(pages.length-1,n));
+   index.hidden=current!==-1;
+   pages.forEach((p,i)=>p.hidden=i!==current);
+   document.getElementById('bookPosition').textContent=current===-1?'ÍNDICE':('PÁGINA '+(current+2)+' / '+(pages.length+1));
+   document.getElementById('bookPrev').disabled=current===-1;
+   document.getElementById('bookNext').textContent=current===pages.length-1?'Volver al índice':'Siguiente →';
+   window.scrollTo({top:0,behavior:'instant'});
+  }
+  document.getElementById('bookPrev').addEventListener('click',()=>show(current-1));
+  document.getElementById('bookNext').addEventListener('click',()=>show(current===pages.length-1?-1:current+1));
+  list.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show(Number(a.getAttribute('href').split('-').pop())-2)}));
+  show(-1);
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',buildBook);else buildBook();
 })();
 </script>
 </body></html>

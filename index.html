@@ -339,7 +339,7 @@ th{color:#8a6035}th,td{border-color:#d2c2a5}td{color:#594733}
 
 
 <section class="section" id="rasgos"><div class="kicker">04</div><h2>Rasgos</h2>
-<p>Los Rasgos representan aquello que un personaje sabe hacer especialmente bien gracias a su experiencia, entrenamiento o conocimientos. Si un Rasgo resulta directamente relevante para la acción, concede ventaja. Solo puedes aplicar un Rasgo por tirada.</p>
+<p>Todos los Rasgos conceden ventaja cuando son directamente relevantes para una acción. Solo puedes aplicar un Rasgo por tirada. Los Rasgos representan aquello que un personaje sabe hacer especialmente bien gracias a su experiencia, entrenamiento o conocimientos.</p>
 <p>Al escoger un Rasgo recibes también sus tres objetos de equipo sugeridos. Cuando un objeto tiene una importancia significativa en la acción, puede conceder ventaja. Si una acción requiere equipo y no dispones de él, tienes desventaja.</p>
 <p>Algunos Rasgos dependen de herramientas o armas concretas. Espadachín, Maestro Chasquilla y Tirador requieren disponer del equipo adecuado para poder utilizarse. </p>
 <p>También puedes elegir un Rasgo personalizado, describiendo la especialidad y las situaciones en que resulta aplicable. Su nombre y sus límites deben acordarse con el Narrador. Un Rasgo personalizado no concede equipo automático, por lo que los objetos necesarios deben anotarse por separado.</p>
@@ -499,7 +499,7 @@ const b=document.getElementById('menuBtn'),n=document.getElementById('navlinks')
    select.value=current;
   });
  }
- function syncTrait(i,overwrite=false){const select=document.getElementById('traitName'+i),desc=document.getElementById('traitDesc'+i),equip=document.getElementById('traitEquip'+i),entry=traitCatalog[select.value];if(entry){if(overwrite||!desc.value)desc.value=entry.description;desc.readOnly=true;equip.textContent='Equipo sugerido: '+entry.equipment}else if(select.value==='Personalizado'){desc.readOnly=false;equip.textContent='Rasgo personalizado: escribe su nombre y descripción, y anota el equipo necesario en la sección Equipo.'}else{if(overwrite)desc.value='';desc.readOnly=false;equip.textContent='El equipo sugerido aparecerá al seleccionar un Rasgo.'}if(overwrite)persist()}
+ function syncTrait(i,overwrite=false){const select=document.getElementById('traitName'+i),desc=document.getElementById('traitDesc'+i),equip=document.getElementById('traitEquip'+i),entry=traitCatalog[select.value];if(entry){if(overwrite||!desc.value)desc.value=entry.description+" Cuando este Rasgo sea directamente relevante para una acción, obtienes ventaja.";desc.readOnly=true;equip.textContent='Equipo sugerido: '+entry.equipment}else if(select.value==='Personalizado'){desc.readOnly=false;equip.textContent='Rasgo personalizado: escribe su nombre y descripción, y anota el equipo necesario en la sección Equipo.'}else{if(overwrite)desc.value='';desc.readOnly=false;equip.textContent='El equipo sugerido aparecerá al seleccionar un Rasgo.'}if(overwrite)persist()}
  traitSelects.forEach((select,index)=>{const i=index+1;select.addEventListener('change',()=>{syncTrait(i,true);refreshTraitOptions();updateTraitEquipment()});syncTrait(i,false)});
  refreshTraitOptions();
  updateTraitEquipment();

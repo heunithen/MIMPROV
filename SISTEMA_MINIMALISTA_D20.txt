@@ -64,9 +64,20 @@ Vitalidad inicial: lanzar y sumar 1d12 + 1d10 + 1d8 + 1d6 + 1d4.
 Mínimo 5, máximo 40, promedio 22,5.
 
 9. COMPRAR ÉXITOS
-Un personaje puede gastar Vitalidad para convertir una tirada fallida en éxito. Cada punto faltante cuesta 2 de Vitalidad.
-Coste = (dificultad - resultado) x 2.
-Ejemplo: resultado 12 contra dificultad 15: faltan 3, cuesta 6 de Vitalidad.
+Un personaje puede gastar Vitalidad para convertir una tirada fallida en éxito. El coste aumenta progresivamente por cada punto adicional que se compra en una misma tirada. El primer punto cuesta 1 de Vitalidad; el segundo, 2 adicionales; el tercero, 3 adicionales, y así sucesivamente.
+Coste total = n x (n + 1) / 2, donde n es la cantidad de puntos que faltan para alcanzar la dificultad.
+Ejemplo: resultado 12 contra dificultad 15: faltan 3 puntos. Cuesta 1 + 2 + 3 = 6 de Vitalidad.
+Tabla de costes acumulados:
++1 = 1 de Vitalidad.
++2 = 3 de Vitalidad.
++3 = 6 de Vitalidad.
++4 = 10 de Vitalidad.
++5 = 15 de Vitalidad.
++6 = 21 de Vitalidad.
++7 = 28 de Vitalidad.
++8 = 36 de Vitalidad.
++9 = 45 de Vitalidad.
++10 = 55 de Vitalidad.
 Puede comprar el éxito si dispone de suficiente Vitalidad. Queda pendiente la interacción con el 1 natural.
 
 10. VITALIDAD 0

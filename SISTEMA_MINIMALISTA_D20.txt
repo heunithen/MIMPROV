@@ -1,0 +1,99 @@
+SISTEMA MINIMALISTA D20
+Versión de desarrollo
+
+Sistema de creación libre, sin clases ni arquetipos. Combina seis atributos, dados de atributo, rasgos especializados, competencia por nivel y una reserva de Vitalidad.
+
+1. ATRIBUTOS
+Fuerza: potencia muscular y esfuerzos físicos.
+Agilidad: velocidad, coordinación, equilibrio y precisión.
+Resistencia: salud, aguante físico y tolerancia al dolor.
+Inteligencia: conocimiento, razonamiento y memoria.
+Percepción: observación, atención y detección de detalles.
+Voluntad: autocontrol, concentración y resistencia mental.
+
+2. DADOS DE ATRIBUTO
+Durante la creación se distribuyen libremente cinco dados entre los seis atributos, uno por atributo. El sexto queda sin dado.
+1d4: básica.
+1d6: competente.
+1d8: avanzada.
+1d10: experta.
+1d12: magistral.
+Sin dado: deficiente.
+El atributo sin dado no añade ningún valor, pero puede recibir competencia si corresponde.
+
+3. RASGOS ESPECIALIZADOS
+Los rasgos representan conocimientos, talentos y especializaciones. Se eligen libremente y no están ligados obligatoriamente a un atributo. Se pueden crear rasgos personalizados junto al narrador.
+Atlético: correr, saltar, trepar y nadar.
+Conocedor de…: conocimientos especializados en un área.
+Espadachín: combate cuerpo a cuerpo con armas.
+Furtivo: ocultarse, evitar la detección y abrir cerraduras.
+Intimidante: imponer respeto o temor.
+Investigador: seguir pistas, interrogar y conectar indicios.
+Liderazgo: coordinar grupos, distribuir tareas y mantener la moral.
+Maestro Chasquilla: reparar, construir y modificar mecanismos.
+Observador: detectar detalles, movimientos y sonidos.
+Peleador: combatir sin armas, golpear, esquivar y sujetar.
+Persuasivo: negociar, convencer y conseguir cooperación.
+Sanador: atender heridas y aplicar cuidados médicos.
+Superviviente: orientarse, conseguir recursos y sobrevivir en entornos hostiles.
+Tirador: apuntar y utilizar armas de proyectiles.
+
+4. BONIFICADOR DE COMPETENCIA
+El bonificador es igual al nivel del personaje: nivel 1 = +1, nivel 2 = +2, nivel 3 = +3, nivel 4 = +4, nivel 5 = +5, nivel 6 = +6.
+Se aplica cuando un rasgo es directamente relevante para la acción. El atributo depende de cómo se realice la acción.
+
+5. TIRADAS
+1d20 + dado de atributo + competencia, si corresponde.
+Si el resultado iguala o supera la dificultad, hay éxito. Si es inferior, hay fallo.
+Dificultades: 10 fácil, 15 media, 20 difícil.
+Ejemplo: nivel 3, Agilidad 1d8 y Espadachín: 1d20 + 1d8 + 3. Sin rasgo aplicable: 1d20 + 1d8.
+
+6. RESULTADOS NATURALES
+20 natural: éxito automático o crítico.
+1 natural: fallo automático.
+Solo cuenta el d20 utilizado para resolver la tirada. Los efectos específicos de los críticos están pendientes.
+
+7. VENTAJA Y DESVENTAJA
+Ventaja: lanzar dos d20 y conservar el mayor.
+Desventaja: lanzar dos d20 y conservar el menor.
+Después se añade el dado de atributo y la competencia aplicable. El d20 descartado no produce efectos especiales.
+
+8. VITALIDAD
+Único recurso del personaje. Representa la capacidad de soportar daños, esfuerzos y situaciones peligrosas.
+Vitalidad inicial: lanzar y sumar 1d12 + 1d10 + 1d8 + 1d6 + 1d4.
+Mínimo 5, máximo 40, promedio 22,5.
+
+9. COMPRAR ÉXITOS
+Un personaje puede gastar Vitalidad para convertir una tirada fallida en éxito. Cada punto faltante cuesta 2 de Vitalidad.
+Coste = (dificultad - resultado) x 2.
+Ejemplo: resultado 12 contra dificultad 15: faltan 3, cuesta 6 de Vitalidad.
+Puede comprar el éxito si dispone de suficiente Vitalidad. Queda pendiente la interacción con el 1 natural.
+
+10. VITALIDAD 0
+Todas las tiradas se realizan con desventaja. No se reciben bonificadores de ningún tipo, incluida la competencia. Solo se permite ventaja o desventaja por decisión del narrador.
+Pendiente precisar si conserva el dado de atributo.
+
+11. DESCANSO
+Descanso corto: 1 hora. Recupera Vitalidad lanzando el dado de Resistencia, Voluntad o ambos, según se determine.
+Descanso largo: 8 horas o más, según las circunstancias. Recupera toda la Vitalidad y elimina todos los estados.
+
+12. PROGRESIÓN
+Un nivel por sesión, hasta el nivel 6. Sesión 1: nivel 1; sesión 2: nivel 2; sesión 3: nivel 3; sesión 4: nivel 4; sesión 5: nivel 5; sesión 6: nivel 6. La competencia es igual al nivel.
+
+13. CREACIÓN LIBRE
+No existen clases ni arquetipos. El jugador combina libremente atributos y rasgos. Ningún rasgo exige un atributo específico.
+1. Definir el concepto.
+2. Distribuir los cinco dados entre los seis atributos.
+3. Elegir los rasgos iniciales.
+4. Calcular la Vitalidad.
+5. Seleccionar el equipo inicial.
+
+14. REGLAS PENDIENTES
+Cantidad de rasgos iniciales y adquisición al subir de nivel.
+Sistema de daño y funcionamiento de los estados.
+Efectos de los críticos.
+Descanso corto: usar Resistencia, Voluntad o ambos.
+Dado de atributo a 0 de Vitalidad.
+Interacción entre el 1 natural y la compra de éxitos.
+Equipo e influencia en las tiradas.
+Reglas de combate.

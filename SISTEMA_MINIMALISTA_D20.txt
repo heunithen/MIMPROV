@@ -23,12 +23,15 @@ El atributo sin dado no añade ningún valor a la tirada.
 
 3. TIRADAS
 La tirada se calcula así:
-1d20 + dado de atributo.
+1d20 + dado de atributo + rasgo aplicable (+2) + equipo aplicable (+1).
 Si el resultado iguala o supera la dificultad, hay éxito. Si es inferior, hay fallo.
+Un rasgo solo concede su +2 cuando resulta directamente relevante para la acción. Solo puede aplicarse un rasgo por tirada.
+Un objeto o equipo solo concede +1 cuando resulta directamente relevante y aporta una ventaja material a la acción. Solo puede aplicarse un objeto por tirada.
+Los bonificadores de rasgo y equipo pueden combinarse: el máximo es +3. No se acumulan varios rasgos ni varios objetos en una misma tirada.
 Dificultades: 10 fácil, 15 media, 20 difícil.
 El atributo utilizado depende de cómo se realice la acción.
 Ejemplo: un personaje con Agilidad 1d8 tira 1d20 + 1d8 para una acción basada en Agilidad.
-No existen rasgos ni bonificadores de competencia. El nivel del personaje no se suma a las tiradas.
+Los bonificadores de rasgo y equipo son fijos y no aumentan con el nivel. El nivel del personaje no se suma a las tiradas.
 
 4. RESULTADOS NATURALES
 20 natural: éxito automático o crítico.
@@ -78,7 +81,7 @@ Al subir de nivel, el personaje obtiene nuevas capacidades propias de su arqueti
 11. ARQUETIPOS
 El arquetipo define la identidad, el estilo de juego y las capacidades especiales que el personaje puede desarrollar. Cada arquetipo ofrece un atributo principal y dos atributos alternativos para asignar el d12.
 El jugador debe elegir uno de esos tres atributos: el d12 no puede colocarse fuera de las opciones de su arquetipo. El atributo principal es la recomendación más representativa, pero las dos alternativas son igualmente válidas.
-Los arquetipos no conceden rasgos ni bonificadores a las tiradas. Su diferenciación mecánica se desarrolla mediante sus capacidades propias, que se desbloquean al subir de nivel.
+Los arquetipos no conceden bonificadores generales a las tiradas. Su diferenciación mecánica se desarrolla mediante sus capacidades propias, que se desbloquean al subir de nivel. Los rasgos se aplican según su relevancia para cada acción y no dependen del arquetipo.
 
 Intrépido
 Personaje audaz, resistente y decidido. Se enfrenta al peligro, supera obstáculos y actúa cuando los demás dudan.
@@ -155,6 +158,6 @@ Funcionamiento de los estados.
 Descanso corto: usar Resistencia, Voluntad o ambos.
 Dado de atributo a 0 de Vitalidad.
 Interacción entre el 1 natural y la compra de éxitos.
-Equipo e influencia en las tiradas.
+Definir la lista de rasgos disponibles y cuántos elige cada personaje durante la creación.
 Ajuste del daño de las criaturas según su nivel.
 Efectos específicos de los críticos fuera del combate.

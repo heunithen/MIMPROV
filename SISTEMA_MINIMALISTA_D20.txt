@@ -1,7 +1,7 @@
 SISTEMA MINIMALISTA D20
 Versión de desarrollo
 
-Sistema de creación libre, sin clases ni arquetipos. Combina seis atributos, dados de atributo, rasgos especializados, competencia por nivel y una reserva de Vitalidad.
+Sistema con seis arquetipos y creación de personajes mediante atributos, dados de atributo, rasgos especializados, competencia por nivel y una reserva de Vitalidad.
 
 1. ATRIBUTOS
 Fuerza: potencia muscular y esfuerzos físicos.
@@ -91,15 +91,26 @@ Descanso largo: 8 horas o más, según las circunstancias. Recupera toda la Vita
 12. PROGRESIÓN
 Un nivel por sesión, hasta el nivel 6. Sesión 1: nivel 1; sesión 2: nivel 2; sesión 3: nivel 3; sesión 4: nivel 4; sesión 5: nivel 5; sesión 6: nivel 6. La competencia es igual al nivel.
 
-13. CREACIÓN LIBRE
-No existen clases ni arquetipos. El jugador combina libremente atributos y rasgos. Ningún rasgo exige un atributo específico.
+13. ARQUETIPOS
+El sistema contempla seis arquetipos:
+Intrépido.
+Sutil.
+Místico.
+Guía.
+Violento.
+Sociable.
+
+Las capacidades y reglas particulares de cada arquetipo están pendientes de desarrollo.
+
+14. CREACIÓN DE PERSONAJES
+El jugador combina libremente atributos y rasgos. Ningún rasgo exige un atributo específico.
 1. Definir el concepto.
 2. Distribuir los cinco dados entre los seis atributos.
 3. Elegir los rasgos iniciales.
 4. Calcular la Vitalidad.
 5. Seleccionar el equipo inicial.
 
-14. REGLAS PENDIENTES
+15. REGLAS PENDIENTES
 Cantidad de rasgos iniciales y adquisición al subir de nivel.
 Sistema de daño y funcionamiento de los estados.
 Efectos de los críticos.

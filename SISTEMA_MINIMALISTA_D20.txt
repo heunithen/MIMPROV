@@ -81,7 +81,7 @@ Tabla de costes acumulados:
 Puede comprar el éxito si dispone de suficiente Vitalidad. Queda pendiente la interacción con el 1 natural.
 
 10. VITALIDAD 0
-Todas las tiradas se realizan con desventaja. No se reciben bonificadores de ningún tipo, incluida la competencia. Solo se permite ventaja o desventaja por decisión del narrador.
+No se reciben bonificadores de ningún tipo, incluida la competencia. La ventaja o desventaja solo se aplica por decisión del narrador.
 Pendiente precisar si conserva el dado de atributo.
 
 11. DESCANSO

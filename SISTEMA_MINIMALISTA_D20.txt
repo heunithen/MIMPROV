@@ -89,7 +89,8 @@ Descanso corto: 1 hora. Recupera Vitalidad lanzando el dado de Resistencia, Volu
 Descanso largo: 8 horas o más, según las circunstancias. Recupera toda la Vitalidad y elimina todos los estados.
 
 12. PROGRESIÓN
-Un nivel por sesión, hasta el nivel 6. Sesión 1: nivel 1; sesión 2: nivel 2; sesión 3: nivel 3; sesión 4: nivel 4; sesión 5: nivel 5; sesión 6: nivel 6.\nPor ahora, el único beneficio general al subir de nivel es el aumento del bonificador de competencia, que es igual al nivel. Además, cada arquetipo tendrá capacidades propias que se irán desbloqueando con la progresión. Estas capacidades están pendientes de diseño.
+Un nivel por sesión, hasta el nivel 6. Sesión 1: nivel 1; sesión 2: nivel 2; sesión 3: nivel 3; sesión 4: nivel 4; sesión 5: nivel 5; sesión 6: nivel 6.
+Por ahora, el único beneficio general al subir de nivel es el aumento del bonificador de competencia, que es igual al nivel. Además, cada arquetipo tendrá capacidades propias que se irán desbloqueando con la progresión. Estas capacidades están pendientes de diseño.
 
 13. ARQUETIPOS
 Los arquetipos orientan la identidad y las especializaciones iniciales del personaje. Cada uno ofrece un atributo principal y dos atributos alternativos para asignar el d12. El jugador debe elegir uno de esos tres atributos: el d12 no puede colocarse fuera de las opciones de su arquetipo. El atributo principal es la recomendación más representativa, pero las dos alternativas son igualmente válidas. Los rasgos característicos y alternativos orientan la elección de rasgos.
@@ -160,12 +161,26 @@ El jugador combina atributos y rasgos dentro de las opciones de su arquetipo. El
 4. Calcular la Vitalidad.
 5. Seleccionar el equipo inicial.
 
-15. REGLAS PENDIENTES
+15. RIESGO
+El riesgo de una acción es independiente de su dificultad. El narrador determina si la acción implica riesgo y asigna un dado de riesgo: d4, d6, d8, d10, d12 o d20, según la gravedad del peligro.
+Si el personaje falla la tirada, pierde una cantidad de Vitalidad igual al resultado del dado de riesgo. El riesgo se aplica por fallar, aunque la dificultad de la tirada sea baja o alta.
+Ejemplo: la dificultad es 15 y el riesgo es 1d8. El personaje obtiene un resultado total de 12, por lo que falla. El dado de riesgo obtiene 5: pierde 5 puntos de Vitalidad.
+
+16. COMBATE
+En un enfrentamiento contra una criatura, el resultado total de la tirada determina el daño que recibe el personaje o la criatura. Se utiliza el resultado total de la tirada: d20 + dado de atributo + competencia, si corresponde.
+Resultado total de 2: la criatura ataca e inflige 1d12 de daño al personaje. Este resultado provoca el ataque de la criatura incluso si el personaje tiene bonificadores o ventaja.
+1 natural: la criatura inflige 1d20 de daño al personaje.
+Resultados totales de 3 a 8: el personaje pierde 1d10 de Vitalidad.
+Resultados totales de 9 a 14: el personaje pierde 1d8 de Vitalidad.
+Resultado total de 15 o más: el personaje inflige daño a la criatura. El daño es igual al resultado total menos 14. Por ejemplo, un resultado de 15 inflige 1 punto; 16 inflige 2; 17 inflige 3; y 22 inflige 8.
+Un 20 natural siempre es un crítico. En combate, el daño que inflige el personaje se duplica.
+El nivel de la criatura puede modificar la cantidad de daño que inflige. La fórmula o escala para ese ajuste queda pendiente.
+
+17. REGLAS PENDIENTES
 Cantidad de rasgos iniciales y adquisición al subir de nivel.
-Sistema de daño y funcionamiento de los estados.
-Efectos de los críticos.
+Funcionamiento de los estados.
 Descanso corto: usar Resistencia, Voluntad o ambos.
 Dado de atributo a 0 de Vitalidad.
 Interacción entre el 1 natural y la compra de éxitos.
 Equipo e influencia en las tiradas.
-Reglas de combate.
+Ajuste del daño de las criaturas según su nivel.

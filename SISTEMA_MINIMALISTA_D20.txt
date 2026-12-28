@@ -1,7 +1,7 @@
 SISTEMA MINIMALISTA D20
 Versión de desarrollo
 
-Sistema con seis arquetipos y creación de personajes mediante atributos, dados de atributo, rasgos especializados, competencia por nivel y una reserva de Vitalidad.
+Sistema de seis atributos, seis arquetipos con capacidades propias y una reserva de Vitalidad. No utiliza rasgos ni bonificadores de competencia.
 
 1. ATRIBUTOS
 Fuerza: potencia muscular y esfuerzos físicos.
@@ -19,51 +19,33 @@ Durante la creación se distribuyen libremente cinco dados entre los seis atribu
 1d10: experta.
 1d12: magistral.
 Sin dado: deficiente.
-El atributo sin dado no añade ningún valor, pero puede recibir competencia si corresponde.
+El atributo sin dado no añade ningún valor a la tirada.
 
-3. RASGOS ESPECIALIZADOS
-Los rasgos representan conocimientos, talentos y especializaciones. Se eligen libremente y no están ligados obligatoriamente a un atributo. Se pueden crear rasgos personalizados junto al narrador.
-Atlético: correr, saltar, trepar y nadar.
-Conocedor de…: conocimientos especializados en un área.
-Espadachín: combate cuerpo a cuerpo con armas.
-Furtivo: ocultarse, evitar la detección y abrir cerraduras.
-Intimidante: imponer respeto o temor.
-Investigador: seguir pistas, interrogar y conectar indicios.
-Liderazgo: coordinar grupos, distribuir tareas y mantener la moral.
-Maestro Chasquilla: reparar, construir y modificar mecanismos.
-Observador: detectar detalles, movimientos y sonidos.
-Peleador: combatir sin armas, golpear, esquivar y sujetar.
-Persuasivo: negociar, convencer y conseguir cooperación.
-Sanador: atender heridas y aplicar cuidados médicos.
-Superviviente: orientarse, conseguir recursos y sobrevivir en entornos hostiles.
-Tirador: apuntar y utilizar armas de proyectiles.
-
-4. BONIFICADOR DE COMPETENCIA
-El bonificador es igual al nivel del personaje: nivel 1 = +1, nivel 2 = +2, nivel 3 = +3, nivel 4 = +4, nivel 5 = +5, nivel 6 = +6.
-Se aplica cuando un rasgo es directamente relevante para la acción. El atributo depende de cómo se realice la acción.
-
-5. TIRADAS
-1d20 + dado de atributo + competencia, si corresponde.
+3. TIRADAS
+La tirada se calcula así:
+1d20 + dado de atributo.
 Si el resultado iguala o supera la dificultad, hay éxito. Si es inferior, hay fallo.
 Dificultades: 10 fácil, 15 media, 20 difícil.
-Ejemplo: nivel 3, Agilidad 1d8 y Espadachín: 1d20 + 1d8 + 3. Sin rasgo aplicable: 1d20 + 1d8.
+El atributo utilizado depende de cómo se realice la acción.
+Ejemplo: un personaje con Agilidad 1d8 tira 1d20 + 1d8 para una acción basada en Agilidad.
+No existen rasgos ni bonificadores de competencia. El nivel del personaje no se suma a las tiradas.
 
-6. RESULTADOS NATURALES
+4. RESULTADOS NATURALES
 20 natural: éxito automático o crítico.
 1 natural: fallo automático.
-Solo cuenta el d20 utilizado para resolver la tirada. Los efectos específicos de los críticos están pendientes.
+Solo cuenta el d20 utilizado para resolver la tirada. Los efectos específicos de los críticos están pendientes de definición.
 
-7. VENTAJA Y DESVENTAJA
+5. VENTAJA Y DESVENTAJA
 Ventaja: lanzar dos d20 y conservar el mayor.
 Desventaja: lanzar dos d20 y conservar el menor.
-Después se añade el dado de atributo y la competencia aplicable. El d20 descartado no produce efectos especiales.
+Después se añade el dado de atributo. El d20 descartado no produce efectos especiales.
 
-8. VITALIDAD
+6. VITALIDAD
 Único recurso del personaje. Representa la capacidad de soportar daños, esfuerzos y situaciones peligrosas.
 Vitalidad inicial: lanzar y sumar 1d12 + 1d10 + 1d8 + 1d6 + 1d4.
 Mínimo 5, máximo 40, promedio 22,5.
 
-9. COMPRAR ÉXITOS
+7. COMPRAR ÉXITOS
 Un personaje puede gastar Vitalidad para convertir una tirada fallida en éxito. El coste aumenta progresivamente por cada punto adicional que se compra en una misma tirada. El primer punto cuesta 1 de Vitalidad; el segundo, 2 adicionales; el tercero, 3 adicionales, y así sucesivamente.
 Coste total = n x (n + 1) / 2, donde n es la cantidad de puntos que faltan para alcanzar la dificultad.
 Ejemplo: resultado 12 contra dificultad 15: faltan 3 puntos. Cuesta 1 + 2 + 3 = 6 de Vitalidad.
@@ -80,68 +62,59 @@ Tabla de costes acumulados:
 +10 = 55 de Vitalidad.
 Puede comprar el éxito si dispone de suficiente Vitalidad. Queda pendiente la interacción con el 1 natural.
 
-10. VITALIDAD 0
-No se reciben bonificadores de ningún tipo, incluida la competencia. La ventaja o desventaja solo se aplica por decisión del narrador.
-Pendiente precisar si conserva el dado de atributo.
+8. VITALIDAD 0
+Al llegar a 0 de Vitalidad, el personaje no recibe bonificadores adicionales. La ventaja o desventaja solo se aplica por decisión del narrador.
+Pendiente precisar si conserva el dado de atributo y cuáles son las consecuencias adicionales de llegar a 0.
 
-11. DESCANSO
+9. DESCANSO
 Descanso corto: 1 hora. Recupera Vitalidad lanzando el dado de Resistencia, Voluntad o ambos, según se determine.
 Descanso largo: 8 horas o más, según las circunstancias. Recupera toda la Vitalidad y elimina todos los estados.
 
-12. PROGRESIÓN
-Un nivel por sesión, hasta el nivel 6. Sesión 1: nivel 1; sesión 2: nivel 2; sesión 3: nivel 3; sesión 4: nivel 4; sesión 5: nivel 5; sesión 6: nivel 6.
-Por ahora, el único beneficio general al subir de nivel es el aumento del bonificador de competencia, que es igual al nivel. Además, cada arquetipo tendrá capacidades propias que se irán desbloqueando con la progresión. Estas capacidades están pendientes de diseño.
+10. PROGRESIÓN
+El personaje avanza un nivel por sesión, hasta el nivel 6.
+El nivel no aumenta los resultados de las tiradas ni concede bonificadores generales.
+Al subir de nivel, el personaje obtiene nuevas capacidades propias de su arquetipo. La lista y el funcionamiento de esas capacidades están pendientes de diseño.
 
-13. ARQUETIPOS
-Los arquetipos orientan la identidad y las especializaciones iniciales del personaje. Cada uno ofrece un atributo principal y dos atributos alternativos para asignar el d12. El jugador debe elegir uno de esos tres atributos: el d12 no puede colocarse fuera de las opciones de su arquetipo. El atributo principal es la recomendación más representativa, pero las dos alternativas son igualmente válidas. Los rasgos característicos y alternativos orientan la elección de rasgos.
+11. ARQUETIPOS
+El arquetipo define la identidad, el estilo de juego y las capacidades especiales que el personaje puede desarrollar. Cada arquetipo ofrece un atributo principal y dos atributos alternativos para asignar el d12.
+El jugador debe elegir uno de esos tres atributos: el d12 no puede colocarse fuera de las opciones de su arquetipo. El atributo principal es la recomendación más representativa, pero las dos alternativas son igualmente válidas.
+Los arquetipos no conceden rasgos ni bonificadores a las tiradas. Su diferenciación mecánica se desarrolla mediante sus capacidades propias, que se desbloquean al subir de nivel.
 
 Intrépido
 Personaje audaz, resistente y decidido. Se enfrenta al peligro, supera obstáculos y actúa cuando los demás dudan.
-Rasgos característicos: Atlético, Superviviente, Intimidante.
-Rasgo alternativo: Peleador.
 Atributo principal para el d12: Resistencia.
 Atributos alternativos para el d12: Fuerza o Agilidad.
-Especialidad: sobrevivir a situaciones peligrosas y superar desafíos físicos.
+Concepto: sobrevivir a situaciones peligrosas y superar desafíos físicos.
 
 Sutil
 Personaje discreto, preciso y observador. Prefiere evitar enfrentamientos, infiltrarse y resolver problemas sin llamar la atención.
-Rasgos característicos: Furtivo, Observador, Tirador.
-Rasgo alternativo: Investigador.
 Atributo principal para el d12: Agilidad.
 Atributos alternativos para el d12: Percepción o Inteligencia.
-Especialidad: infiltrarse, detectar oportunidades y actuar con precisión.
+Concepto: infiltrarse, detectar oportunidades y actuar con precisión.
 
 Místico
 Personaje dedicado al conocimiento oculto, la magia y la comprensión de fenómenos sobrenaturales.
-Rasgos característicos: Conocedor de lo arcano, Investigador.
-Rasgos alternativos: Persuasivo, Sanador.
 Atributo principal para el d12: Voluntad.
 Atributos alternativos para el d12: Inteligencia o Percepción.
-Especialidad: comprender y manipular fuerzas sobrenaturales.
+Concepto: comprender y manipular fuerzas sobrenaturales.
 
 Guía
 Personaje experimentado, atento y preparado. Orienta al grupo, interpreta el entorno y encuentra soluciones prácticas.
-Rasgos característicos: Superviviente, Observador, Liderazgo.
-Rasgos alternativos: Sanador, Maestro Chasquilla.
 Atributo principal para el d12: Percepción.
 Atributos alternativos para el d12: Inteligencia o Voluntad.
-Especialidad: mantener al grupo preparado, informado y fuera de peligro.
+Concepto: mantener al grupo preparado, informado y fuera de peligro.
 
 Violento
 Personaje especializado en la confrontación directa. Resuelve los problemas mediante fuerza, agresividad y dominio físico.
-Rasgos característicos: Peleador, Espadachín, Intimidante.
-Rasgo alternativo: Atlético.
 Atributo principal para el d12: Fuerza.
 Atributos alternativos para el d12: Resistencia o Agilidad.
-Especialidad: imponerse en enfrentamientos y neutralizar amenazas.
+Concepto: imponerse en enfrentamientos y neutralizar amenazas.
 
 Sociable
 Personaje comunicativo, persuasivo y capaz de relacionarse con diferentes personas. Obtiene información, establece contactos y consigue cooperación.
-Rasgos característicos: Persuasivo, Liderazgo, Intimidante.
-Rasgos alternativos: Investigador, Conocedor de…
 Atributo principal para el d12: Voluntad.
 Atributos alternativos para el d12: Inteligencia o Percepción.
-Especialidad: influir en las personas y desenvolverse en situaciones sociales.
+Concepto: influir en las personas y desenvolverse en situaciones sociales.
 
 Resumen de atributos habituales para el d12:
 Intrépido: Resistencia.
@@ -153,22 +126,22 @@ Sociable: Voluntad.
 
 El jugador elige dónde colocar el d12 entre el atributo principal y los dos atributos alternativos de su arquetipo. La elección de cualquiera de los tres cumple la regla; no es obligatorio escoger el atributo principal. Los demás dados se distribuyen libremente entre los cinco atributos restantes, dejando uno sin dado.
 
-14. CREACIÓN DE PERSONAJES
-El jugador combina atributos y rasgos dentro de las opciones de su arquetipo. El d12 debe asignarse a uno de los tres atributos permitidos por el arquetipo: el principal o cualquiera de sus dos alternativas. Ningún rasgo exige un atributo específico.\nCada arquetipo ofrece una lista de al menos tres rasgos sugeridos. El jugador elige exactamente tres rasgos de esa lista para su personaje.
-1. Definir el concepto.
-2. Elegir el arquetipo, colocar el d12 en uno de sus tres atributos permitidos y distribuir los otros cuatro dados entre los cinco atributos restantes, dejando uno sin dado.
-3. Elegir los rasgos iniciales.
-4. Calcular la Vitalidad.
-5. Seleccionar el equipo inicial.
+12. CREACIÓN DE PERSONAJES
+1. Definir el concepto del personaje.
+2. Elegir un arquetipo.
+3. Colocar el d12 en el atributo principal o en uno de los dos atributos alternativos permitidos por el arquetipo.
+4. Distribuir los otros cuatro dados entre los cinco atributos restantes, dejando uno sin dado.
+5. Calcular la Vitalidad.
+6. Seleccionar el equipo inicial.
 
-15. RIESGO
+13. RIESGO
 El riesgo de una acción es independiente de su dificultad. El narrador determina si la acción implica riesgo y asigna un dado de riesgo: d4, d6, d8, d10, d12 o d20, según la gravedad del peligro.
 Si el personaje falla la tirada, pierde una cantidad de Vitalidad igual al resultado del dado de riesgo. El riesgo se aplica por fallar, aunque la dificultad de la tirada sea baja o alta.
 Ejemplo: la dificultad es 15 y el riesgo es 1d8. El personaje obtiene un resultado total de 12, por lo que falla. El dado de riesgo obtiene 5: pierde 5 puntos de Vitalidad.
 
-16. COMBATE
-En un enfrentamiento contra una criatura, el resultado total de la tirada determina el daño que recibe el personaje o la criatura. Se utiliza el resultado total de la tirada: d20 + dado de atributo + competencia, si corresponde.
-Resultado total de 2: la criatura ataca e inflige 1d12 de daño al personaje. Este resultado provoca el ataque de la criatura incluso si el personaje tiene bonificadores o ventaja.
+14. COMBATE
+En un enfrentamiento contra una criatura, el resultado total de la tirada determina el daño que recibe el personaje o la criatura. Se utiliza el resultado total de la tirada: d20 + dado de atributo.
+Resultado total de 2: la criatura ataca e inflige 1d12 de daño al personaje. Este resultado provoca el ataque de la criatura incluso si el personaje tiene ventaja.
 1 natural: la criatura inflige 1d20 de daño al personaje.
 Resultados totales de 3 a 8: el personaje pierde 1d10 de Vitalidad.
 Resultados totales de 9 a 14: el personaje pierde 1d8 de Vitalidad.
@@ -176,11 +149,12 @@ Resultado total de 15 o más: el personaje inflige daño a la criatura. El daño
 Un 20 natural siempre es un crítico. En combate, el daño que inflige el personaje se duplica.
 El nivel de la criatura puede modificar la cantidad de daño que inflige. La fórmula o escala para ese ajuste queda pendiente.
 
-17. REGLAS PENDIENTES
-Cantidad de rasgos iniciales y adquisición al subir de nivel.
+15. REGLAS PENDIENTES
+Capacidades propias de cada arquetipo y niveles en que se desbloquean.
 Funcionamiento de los estados.
 Descanso corto: usar Resistencia, Voluntad o ambos.
 Dado de atributo a 0 de Vitalidad.
 Interacción entre el 1 natural y la compra de éxitos.
 Equipo e influencia en las tiradas.
 Ajuste del daño de las criaturas según su nivel.
+Efectos específicos de los críticos fuera del combate.

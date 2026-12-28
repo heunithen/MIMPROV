@@ -89,7 +89,7 @@ Descanso corto: 1 hora. Recupera Vitalidad lanzando el dado de Resistencia, Volu
 Descanso largo: 8 horas o más, según las circunstancias. Recupera toda la Vitalidad y elimina todos los estados.
 
 12. PROGRESIÓN
-Un nivel por sesión, hasta el nivel 6. Sesión 1: nivel 1; sesión 2: nivel 2; sesión 3: nivel 3; sesión 4: nivel 4; sesión 5: nivel 5; sesión 6: nivel 6. La competencia es igual al nivel.
+Un nivel por sesión, hasta el nivel 6. Sesión 1: nivel 1; sesión 2: nivel 2; sesión 3: nivel 3; sesión 4: nivel 4; sesión 5: nivel 5; sesión 6: nivel 6.\nPor ahora, el único beneficio general al subir de nivel es el aumento del bonificador de competencia, que es igual al nivel. Además, cada arquetipo tendrá capacidades propias que se irán desbloqueando con la progresión. Estas capacidades están pendientes de diseño.
 
 13. ARQUETIPOS
 Los arquetipos orientan la identidad y las especializaciones iniciales del personaje. Cada uno ofrece un atributo principal y dos atributos alternativos para asignar el d12. El jugador debe elegir uno de esos tres atributos: el d12 no puede colocarse fuera de las opciones de su arquetipo. El atributo principal es la recomendación más representativa, pero las dos alternativas son igualmente válidas. Los rasgos característicos y alternativos orientan la elección de rasgos.
@@ -153,7 +153,7 @@ Sociable: Voluntad.
 El jugador elige dónde colocar el d12 entre el atributo principal y los dos atributos alternativos de su arquetipo. La elección de cualquiera de los tres cumple la regla; no es obligatorio escoger el atributo principal. Los demás dados se distribuyen libremente entre los cinco atributos restantes, dejando uno sin dado.
 
 14. CREACIÓN DE PERSONAJES
-El jugador combina atributos y rasgos dentro de las opciones de su arquetipo. El d12 debe asignarse a uno de los tres atributos permitidos por el arquetipo: el principal o cualquiera de sus dos alternativas. Ningún rasgo exige un atributo específico.
+El jugador combina atributos y rasgos dentro de las opciones de su arquetipo. El d12 debe asignarse a uno de los tres atributos permitidos por el arquetipo: el principal o cualquiera de sus dos alternativas. Ningún rasgo exige un atributo específico.\nCada arquetipo ofrece una lista de al menos tres rasgos sugeridos. El jugador elige exactamente tres rasgos de esa lista para su personaje.
 1. Definir el concepto.
 2. Elegir el arquetipo, colocar el d12 en uno de sus tres atributos permitidos y distribuir los otros cuatro dados entre los cinco atributos restantes, dejando uno sin dado.
 3. Elegir los rasgos iniciales.

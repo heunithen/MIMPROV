@@ -88,36 +88,42 @@ Personaje audaz, resistente y decidido. Se enfrenta al peligro, supera obstácul
 Atributo principal para el d12: Resistencia.
 Atributos alternativos para el d12: Fuerza o Agilidad.
 Concepto: sobrevivir a situaciones peligrosas y superar desafíos físicos.
+Rasgos iniciales: Peleador, Superviviente y Atlético.
 
 Sutil
 Personaje discreto, preciso y observador. Prefiere evitar enfrentamientos, infiltrarse y resolver problemas sin llamar la atención.
 Atributo principal para el d12: Agilidad.
 Atributos alternativos para el d12: Percepción o Inteligencia.
 Concepto: infiltrarse, detectar oportunidades y actuar con precisión.
+Rasgos iniciales: Furtivo, Observador y Tirador.
 
 Místico
 Personaje dedicado al conocimiento oculto, la magia y la comprensión de fenómenos sobrenaturales.
 Atributo principal para el d12: Voluntad.
 Atributos alternativos para el d12: Inteligencia o Percepción.
 Concepto: comprender y manipular fuerzas sobrenaturales.
+Rasgos iniciales: Conocedor de…, Investigador y Sanador.
 
 Guía
 Personaje experimentado, atento y preparado. Orienta al grupo, interpreta el entorno y encuentra soluciones prácticas.
 Atributo principal para el d12: Percepción.
 Atributos alternativos para el d12: Inteligencia o Voluntad.
 Concepto: mantener al grupo preparado, informado y fuera de peligro.
+Rasgos iniciales: Observador, Superviviente y Maestro Chasquilla.
 
 Violento
 Personaje especializado en la confrontación directa. Resuelve los problemas mediante fuerza, agresividad y dominio físico.
 Atributo principal para el d12: Fuerza.
 Atributos alternativos para el d12: Resistencia o Agilidad.
 Concepto: imponerse en enfrentamientos y neutralizar amenazas.
+Rasgos iniciales: Peleador, Espadachín e Intimidante.
 
 Sociable
 Personaje comunicativo, persuasivo y capaz de relacionarse con diferentes personas. Obtiene información, establece contactos y consigue cooperación.
 Atributo principal para el d12: Voluntad.
 Atributos alternativos para el d12: Inteligencia o Percepción.
 Concepto: influir en las personas y desenvolverse en situaciones sociales.
+Rasgos iniciales: Persuasivo, Liderazgo e Investigador.
 
 Resumen de atributos habituales para el d12:
 Intrépido: Resistencia.
@@ -129,13 +135,43 @@ Sociable: Voluntad.
 
 El jugador elige dónde colocar el d12 entre el atributo principal y los dos atributos alternativos de su arquetipo. La elección de cualquiera de los tres cumple la regla; no es obligatorio escoger el atributo principal. Los demás dados se distribuyen libremente entre los cinco atributos restantes, dejando uno sin dado.
 
-12. CREACIÓN DE PERSONAJES
+12. LISTA DE RASGOS
+Los rasgos representan competencias, conocimientos o especialidades concretas del personaje. Cada personaje comienza con los tres rasgos establecidos por su arquetipo.
+
+Lista completa de rasgos:
+- Atlético.
+- Conocedor de… (permite especificar un campo de conocimiento).
+- Espadachín.
+- Furtivo.
+- Intimidante.
+- Investigador.
+- Liderazgo.
+- Maestro Chasquilla.
+- Observador.
+- Peleador.
+- Persuasivo.
+- Sanador.
+- Superviviente.
+- Tirador.
+- Rasgo personalizado, definido con el narrador para representar una especialidad que no esté cubierta por los anteriores.
+
+Distribución inicial por arquetipo:
+Intrépido: Peleador, Superviviente y Atlético.
+Sutil: Furtivo, Observador y Tirador.
+Místico: Conocedor de…, Investigador y Sanador.
+Guía: Observador, Superviviente y Maestro Chasquilla.
+Violento: Peleador, Espadachín e Intimidante.
+Sociable: Persuasivo, Liderazgo e Investigador.
+
+Un personaje solo puede aplicar un rasgo por tirada y recibe +2 cuando ese rasgo es directamente relevante para la acción. Los rasgos no se acumulan entre sí. El rasgo personalizado debe acordarse con el narrador y mantener un alcance comparable al resto.
+
+13. CREACIÓN DE PERSONAJES
 1. Definir el concepto del personaje.
-2. Elegir un arquetipo.
+2. Elegir un arquetipo y recibir sus tres rasgos iniciales.
 3. Colocar el d12 en el atributo principal o en uno de los dos atributos alternativos permitidos por el arquetipo.
 4. Distribuir los otros cuatro dados entre los cinco atributos restantes, dejando uno sin dado.
 5. Calcular la Vitalidad.
-6. Obtener los tres rasgos iniciales que establece el arquetipo elegido.\n7. Seleccionar el equipo inicial.
+6. Seleccionar el equipo inicial.
 
 13. RIESGO
 El riesgo de una acción es independiente de su dificultad. El narrador determina si la acción implica riesgo y asigna un dado de riesgo: d4, d6, d8, d10, d12 o d20, según la gravedad del peligro.
@@ -152,12 +188,11 @@ Resultado total de 15 o más: el personaje inflige daño a la criatura. El daño
 Un 20 natural siempre es un crítico. En combate, el daño que inflige el personaje se duplica.
 El nivel de la criatura puede modificar la cantidad de daño que inflige. La fórmula o escala para ese ajuste queda pendiente.
 
-15. REGLAS PENDIENTES
+16. REGLAS PENDIENTES
 Capacidades propias de cada arquetipo y niveles en que se desbloquean.
 Funcionamiento de los estados.
 Descanso corto: usar Resistencia, Voluntad o ambos.
 Dado de atributo a 0 de Vitalidad.
 Interacción entre el 1 natural y la compra de éxitos.
-Definir cuáles son los tres rasgos iniciales específicos de cada arquetipo.
 Ajuste del daño de las criaturas según su nivel.
 Efectos específicos de los críticos fuera del combate.

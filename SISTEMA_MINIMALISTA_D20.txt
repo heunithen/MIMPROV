@@ -92,7 +92,7 @@ Descanso largo: 8 horas o más, según las circunstancias. Recupera toda la Vita
 Un nivel por sesión, hasta el nivel 6. Sesión 1: nivel 1; sesión 2: nivel 2; sesión 3: nivel 3; sesión 4: nivel 4; sesión 5: nivel 5; sesión 6: nivel 6. La competencia es igual al nivel.
 
 13. ARQUETIPOS
-Los arquetipos orientan la identidad y las especializaciones iniciales del personaje. Cada uno presenta tres rasgos característicos y un atributo donde habitualmente se coloca el d12. Estas recomendaciones no son obligatorias: el jugador puede distribuir sus dados y elegir sus rasgos libremente.
+Los arquetipos orientan la identidad y las especializaciones iniciales del personaje. Cada uno presenta rasgos característicos y tres opciones de atributo para el d12. Es obligatorio colocar el d12 en el atributo principal o en una de las dos alternativas del arquetipo. Los rasgos característicos y alternativos orientan la elección de rasgos.
 
 Intrépido
 Personaje audaz, resistente y decidido. Se enfrenta al peligro, supera obstáculos y actúa cuando los demás dudan.
@@ -150,12 +150,12 @@ Guía: Percepción.
 Violento: Fuerza.
 Sociable: Voluntad.
 
-El atributo recomendado es una orientación, no una obligación. Un personaje puede tener un arquetipo y colocar su d12 en otro atributo para representar una interpretación diferente.
+El d12 debe colocarse obligatoriamente en uno de los tres atributos indicados para el arquetipo: el habitual o una de las dos alternativas. Los demás dados se distribuyen libremente entre los cinco atributos restantes, dejando uno sin dado.
 
 14. CREACIÓN DE PERSONAJES
-El jugador combina libremente atributos y rasgos. Ningún rasgo exige un atributo específico.
+El jugador combina atributos y rasgos dentro de las opciones de su arquetipo. El d12 debe asignarse a uno de los tres atributos permitidos. Ningún rasgo exige un atributo específico.
 1. Definir el concepto.
-2. Distribuir los cinco dados entre los seis atributos.
+2. Elegir el arquetipo, colocar el d12 en uno de sus tres atributos permitidos y distribuir los otros cuatro dados entre los cinco atributos restantes, dejando uno sin dado.
 3. Elegir los rasgos iniciales.
 4. Calcular la Vitalidad.
 5. Seleccionar el equipo inicial.

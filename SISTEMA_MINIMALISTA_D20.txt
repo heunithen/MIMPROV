@@ -92,15 +92,65 @@ Descanso largo: 8 horas o más, según las circunstancias. Recupera toda la Vita
 Un nivel por sesión, hasta el nivel 6. Sesión 1: nivel 1; sesión 2: nivel 2; sesión 3: nivel 3; sesión 4: nivel 4; sesión 5: nivel 5; sesión 6: nivel 6. La competencia es igual al nivel.
 
 13. ARQUETIPOS
-El sistema contempla seis arquetipos:
-Intrépido.
-Sutil.
-Místico.
-Guía.
-Violento.
-Sociable.
+Los arquetipos orientan la identidad y las especializaciones iniciales del personaje. Cada uno presenta tres rasgos característicos y un atributo donde habitualmente se coloca el d12. Estas recomendaciones no son obligatorias: el jugador puede distribuir sus dados y elegir sus rasgos libremente.
 
-Las capacidades y reglas particulares de cada arquetipo están pendientes de desarrollo.
+Intrépido
+Personaje audaz, resistente y decidido. Se enfrenta al peligro, supera obstáculos y actúa cuando los demás dudan.
+Rasgos característicos: Atlético, Superviviente, Intimidante.
+Rasgo alternativo: Peleador.
+Atributo habitual para el d12: Resistencia.
+Otras opciones: Fuerza o Agilidad.
+Especialidad: sobrevivir a situaciones peligrosas y superar desafíos físicos.
+
+Sutil
+Personaje discreto, preciso y observador. Prefiere evitar enfrentamientos, infiltrarse y resolver problemas sin llamar la atención.
+Rasgos característicos: Furtivo, Observador, Tirador.
+Rasgo alternativo: Investigador.
+Atributo habitual para el d12: Agilidad.
+Otras opciones: Percepción o Inteligencia.
+Especialidad: infiltrarse, detectar oportunidades y actuar con precisión.
+
+Místico
+Personaje dedicado al conocimiento oculto, la magia y la comprensión de fenómenos sobrenaturales.
+Rasgos característicos: Conocedor de lo arcano, Investigador.
+Rasgos alternativos: Persuasivo, Sanador.
+Atributo habitual para el d12: Voluntad.
+Otras opciones: Inteligencia o Percepción.
+Especialidad: comprender y manipular fuerzas sobrenaturales.
+
+Guía
+Personaje experimentado, atento y preparado. Orienta al grupo, interpreta el entorno y encuentra soluciones prácticas.
+Rasgos característicos: Superviviente, Observador, Liderazgo.
+Rasgos alternativos: Sanador, Maestro Chasquilla.
+Atributo habitual para el d12: Percepción.
+Otras opciones: Inteligencia o Voluntad.
+Especialidad: mantener al grupo preparado, informado y fuera de peligro.
+
+Violento
+Personaje especializado en la confrontación directa. Resuelve los problemas mediante fuerza, agresividad y dominio físico.
+Rasgos característicos: Peleador, Espadachín, Intimidante.
+Rasgo alternativo: Atlético.
+Atributo habitual para el d12: Fuerza.
+Otras opciones: Resistencia o Agilidad.
+Especialidad: imponerse en enfrentamientos y neutralizar amenazas.
+
+Sociable
+Personaje comunicativo, persuasivo y capaz de relacionarse con diferentes personas. Obtiene información, establece contactos y consigue cooperación.
+Rasgos característicos: Persuasivo, Liderazgo, Intimidante.
+Rasgos alternativos: Investigador, Conocedor de…
+Atributo habitual para el d12: Voluntad.
+Otras opciones: Inteligencia o Percepción.
+Especialidad: influir en las personas y desenvolverse en situaciones sociales.
+
+Resumen de atributos habituales para el d12:
+Intrépido: Resistencia.
+Sutil: Agilidad.
+Místico: Voluntad.
+Guía: Percepción.
+Violento: Fuerza.
+Sociable: Voluntad.
+
+El atributo recomendado es una orientación, no una obligación. Un personaje puede tener un arquetipo y colocar su d12 en otro atributo para representar una interpretación diferente.
 
 14. CREACIÓN DE PERSONAJES
 El jugador combina libremente atributos y rasgos. Ningún rasgo exige un atributo específico.
